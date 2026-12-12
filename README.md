@@ -4,7 +4,7 @@ Her akşamki yemek kararını saniyeler içinde veren, Kayseri ve Anadolu damak 
 
 ## İndir
 
-**[Android uygulamasını indir (ne-pisirsem.apk)](../../releases/latest/download/ne-pisirsem.apk)**
+**[Android uygulamasını indir (ne-pisirsem.apk)](https://github.com/Rifatmatsar/ne-pisirsem/releases/latest/download/ne-pisirsem.apk)**
 
 Android 8.0 ve üstü telefonlarda çalışır. Ücretsizdir, reklam ve hesap yoktur, yalnızca internet izni ister.
 
@@ -28,6 +28,8 @@ Yeni sürüm çıktığında aynı şekilde kurmanız yeterli; dolabınız ve de
 ## Tarayıcıda kullan
 
 iPhone ya da bilgisayar için: https://claude.ai/artifact/6pj329mUmtfZrQT1FCySG9
+
+Tanıtım sitesi: https://claude.ai/artifact/3U34VNBYFqaQjedCW7Xtyz
 
 ## İmza
 
